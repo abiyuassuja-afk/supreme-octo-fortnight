@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-VHPW1H08BK');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parfum Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #3b1d63, #2a1247);
+  color: white;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD IMAGE */
+.card {
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+/* TITLE */
+.title {
+  margin: 25px 0;
+  padding: 14px;
+  text-align: center;
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 40px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* BUTTON */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  margin: 12px 0;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  background: #f1f1f1;
+  color: black;
+  transition: 0.3s;
+}
+
+.btn img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+/* HOVER EFFECT */
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* COLORS */
+.shopee {
+  color: #ff5722;
+}
+
+.tiktok {
+  color: #000;
+}
+
+.wa {
+  color: #0dbb3f;
+}
+
+/* DESCRIPTION */
+.desc {
+  margin-top: 25px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.desc p {
+  margin: 6px 0;
+  opacity: 0.9;
+}
+
+/* ANIMATION */
+.fade-in {
+  animation: fade 1s ease-in-out;
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container fade-in">
+
+  <div class="card">
+    <img src="parfum.jpg" alt="Produk">
+  </div>
+
+  <div class="title">PILIHAN BELANJA</div>
+
+  <a href="https://id.shp.ee/vVo4P8kJ" class="btn shopee"
+onclick="gtag('event','klik_shopee')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Shopee.svg">
+    BELI DI SHOPEE
+  </a>
+
+  <a href="https://vt.tokopedia.com/t/ZS9LnGLqcVu4p-lcbXs/" class="btn tiktok"
+onclick="gtag('event','klik_tiktok')">
+    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png">
+    BELI DI TIKTOK SHOP
+  </a>
+
+  <a href="https://wa.me/6287752480897" class="btn wa"
+onclick="gtag('event','klik_wa')">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+    BELI DI WHATSAPP
+  </a>
+
+  <div class="desc">
+    <p>✨ Aroma manis kalem (gak nyegrak)</p>
+    <p>⏱️ Tahan lama hingga ±18 jam</p>
+    <p>💧 Nyaman dipakai aktivitas harian</p>
+    <p>🤍 Cocok dipakai saat dekat orang</p>
+  </div>
+
+</div>
+
+</body>
+</html>
